@@ -1,0 +1,1 @@
+# seu-freefire.github.io
